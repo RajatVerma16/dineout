@@ -1,4 +1,4 @@
-# QuickDine Frontend
+# DineOut Frontend
 
 Welcome to the frontend repository for **QuickDine** – a modern, premium table booking and reservation platform designed for a seamless dining experience.
 
@@ -32,12 +32,14 @@ Ensure you have **Node.js** (v18 or higher) and **npm** installed.
 ### Installation
 
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/your-username/quickdine-frontend.git
    cd quickdine-frontend
    ```
 
 2. Install dependencies:
+
    ```bash
    npm install
    ```
@@ -51,19 +53,23 @@ Ensure you have **Node.js** (v18 or higher) and **npm** installed.
 ### Development Server
 
 Run the development server locally:
+
 ```bash
 npm run dev
 ```
+
 Open `http://localhost:5173` in your browser.
 
 ### Building for Production
 
 Compile typescript and build the production bundle:
+
 ```bash
 npm run build
 ```
 
 Preview the production build locally:
+
 ```bash
 npm run preview
 ```
